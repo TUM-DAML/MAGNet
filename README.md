@@ -1,15 +1,21 @@
-# MAGNet: Motif-Agnostic Generation of Molecules from Shapes
-Recent advances in machine learning for molecules exhibit great potential for facilitating drug discovery from in silico predictions. Most models for molecule generation rely on the decomposition of molecules into frequently occurring substructures (motifs), from which they generate novel compounds. While motif representations greatly aid in learning molecular distributions, such methods struggle to represent substructures beyond their known motif set. To alleviate this issue and increase flexibility across datasets, we propose MAGNet, a graph-based model that generates abstract shapes before allocating atom and bond types. To this end, we introduce a novel factorisation of the molecules' data distribution that accounts for the molecules' global context and facilitates learning adequate assignments of atoms and bonds onto shapes. Despite the added complexity of shape abstractions, MAGNet outperforms most other graph-based approaches on standard benchmarks. Importantly, we demonstrate that MAGNet's improved expressivity leads to molecules with more topologically distinct structures and, at the same time, diverse atom and bond assignments. 
+# MAGNet: Motif-Agnostic Generation of Molecules from Scaffolds
+
+Published as a conference paper at **ICLR 2025 (Spotlight)** · [arXiv:2305.19303](https://arxiv.org/abs/2305.19303)
+
+Recent advances in machine learning for molecules exhibit great potential for facilitating drug discovery from in silico predictions. Most models for molecule generation rely on the decomposition of molecules into frequently occurring substructures (motifs), from which they generate novel compounds. While motif representations greatly aid in learning molecular distributions, such methods fail to represent substructures beyond their known motif set, posing a fundamental limitation for discovering novel compounds. To address this limitation and enhance structural expressivity, we propose to separate structure from features by abstracting motifs to scaffolds and, subsequently, allocating atom and bond types. To this end, we introduce a novel factorisation of the molecules' data distribution that considers the entire molecular context and facilitates learning adequate assignments of atoms and bonds to scaffolds. Complementary to this, we propose MAGNet, the first model to freely learn motifs. Importantly, we demonstrate that MAGNet's improved expressivity leads to molecules with more structural diversity and, at the same time, diverse atom and bond assignments.
 
 ![](MAGNet.png)
 
+Note: the *scaffolds* of the published paper are called *shapes* in the code.
+
 If you use this repository for your research, please cite:
 ```
-@article{hetzel2023magnet,
-  title={MAGNet: Motif-Agnostic Generation of Molecules from Shapes},
+@inproceedings{hetzel2025magnet,
+  title={MAGNet: Motif-Agnostic Generation of Molecules from Scaffolds},
   author={Hetzel, Leon and Sommer, Johanna and Rieck, Bastian and Theis, Fabian and G{\"u}nnemann, Stephan},
-  journal={arXiv preprint arXiv:2305.19303},
-  year={2023}
+  booktitle={The Thirteenth International Conference on Learning Representations},
+  year={2025},
+  url={https://arxiv.org/abs/2305.19303}
 }
 ```
 
